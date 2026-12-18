@@ -23,7 +23,7 @@ app.use(express.json());
 
 // Endpoint raíz de bienvenida / health check para Render o explorador
 app.get('/', (_req, res) => {
-  res.status(200).send('Hola mundo :D');
+  res.status(200).send('Adios mundo :(');
 });
 
 app.use('/api/auth', authRoutes);
